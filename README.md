@@ -1,3 +1,27 @@
+# 💼 Finance Consulting Website
+
+A modern and responsive Finance Consulting Website built using **Next.js** and **Tailwind CSS**.  
+This project demonstrates scalable frontend architecture, reusable components, and clean UI/UX design tailored for financial and consulting services platforms.
+
+## 🚀 Tech Stack
+
+- Next.js (App Router)
+- Tailwind CSS
+- TypeScript
+- Responsive Design
+- Component-based Architecture
+
+## ✨ Features
+
+- 📱 Fully Responsive Layout
+- ⚡ Fast Performance with Next.js
+- 🎨 Modern UI with Tailwind CSS
+- 🧩 Reusable Components
+- 📄 Service & Consulting Pages Structure
+- 🔍 SEO Friendly Setup
+- 🧭 Clean Navigation & Layout System
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
